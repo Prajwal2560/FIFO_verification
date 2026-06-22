@@ -131,8 +131,8 @@ make wave
 
 ## Author
 
-**Your Name**
+Prajwal Gowda N S
 
-B.Tech Electronics & Communication Engineering (ECE)
+B.E Electronics & Communication Engineering (ECE)
 
 VLSI & FPGA Learner
