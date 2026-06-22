@@ -1,0 +1,181 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Jun 22 16:19:38 2026
+| Host         : DESKTOP-DHK881S running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file fifo_control_sets_placed.rpt
+| Design       : fifo
+| Device       : xc7s25
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   103 |
+|    Minimum number of control sets                        |   103 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |     7 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   103 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |   101 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     1 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |             800 |          196 |
+| Yes          | No                    | Yes                    |              33 |           14 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+--------------------+------------------+------------------+----------------+--------------+
+|  Clock Signal  |    Enable Signal   | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+--------------------+------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | wr_ptr0            | rst_IBUF         |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | mem[2][7]_i_1_n_0  |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[34][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[12][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[32][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[35][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[19][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[15][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[16][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[1][7]_i_1_n_0  |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[20][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[17][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[18][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[21][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[26][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[27][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[33][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[11][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[13][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[25][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[24][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[10][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[22][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[28][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[14][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[29][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[30][7]_i_1_n_0 |                  |                6 |              8 |         1.33 |
+|  clk_IBUF_BUFG | mem[0][7]_i_1_n_0  |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[31][7]_i_1_n_0 |                  |                8 |              8 |         1.00 |
+|  clk_IBUF_BUFG | mem[23][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[87][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[48][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[70][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[65][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[83][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[54][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[74][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[58][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[88][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[89][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[8][7]_i_1_n_0  |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[42][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[73][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[69][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[39][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[46][7]_i_1_n_0 |                  |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | mem[4][7]_i_1_n_0  |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[3][7]_i_1_n_0  |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[47][7]_i_1_n_0 |                  |                7 |              8 |         1.14 |
+|  clk_IBUF_BUFG | mem[57][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[78][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[56][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[51][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[52][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[81][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[82][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[37][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[40][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[44][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[49][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[62][7]_i_1_n_0 |                  |                6 |              8 |         1.33 |
+|  clk_IBUF_BUFG | mem[7][7]_i_1_n_0  |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[60][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[71][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[53][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[85][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[36][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[41][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[43][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[38][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[45][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[59][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[5][7]_i_1_n_0  |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[63][7]_i_1_n_0 |                  |                8 |              8 |         1.00 |
+|  clk_IBUF_BUFG | mem[64][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[72][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[75][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[76][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[77][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[66][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[6][7]_i_1_n_0  |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[79][7]_i_1_n_0 |                  |                8 |              8 |         1.00 |
+|  clk_IBUF_BUFG | mem[80][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[84][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[86][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[67][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[55][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[50][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[61][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[68][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | mem[93][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[99][7]_i_1_n_0 |                  |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[98][7]_i_1_n_0 |                  |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | count[7]_i_1_n_0   | rst_IBUF         |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | mem[92][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[96][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[94][7]_i_1_n_0 |                  |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | mem[95][7]_i_1_n_0 |                  |                8 |              8 |         1.00 |
+|  clk_IBUF_BUFG | mem[9][7]_i_1_n_0  |                  |                8 |              8 |         1.00 |
+|  clk_IBUF_BUFG | mem[97][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[90][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | mem[91][7]_i_1_n_0 |                  |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | rd_ptr0            | rst_IBUF         |                8 |             18 |         2.25 |
++----------------+--------------------+------------------+------------------+----------------+--------------+
+
+

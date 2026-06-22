@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Jun 22 16:25:15 2026
+# Process ID         : 4624
+# Current directory  : C:/Users/User/Desktop/fifo/FIFO/FIFO.runs/impl_1
+# Command line       : vivado.exe -log fifo.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source fifo.tcl -notrace
+# Log file           : C:/Users/User/Desktop/fifo/FIFO/FIFO.runs/impl_1/fifo.vdi
+# Journal file       : C:/Users/User/Desktop/fifo/FIFO/FIFO.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-DHK881S
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+# CPU Frequency      : 2995 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12612 MB
+# Swap memory        : 9788 MB
+# Total Virtual      : 22401 MB
+# Available Virtual  : 7442 MB
+#-----------------------------------------------------------
+source fifo.tcl -notrace
